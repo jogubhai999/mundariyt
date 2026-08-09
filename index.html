@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundariyt — Streamline Your Workflow</title>
+  <meta name="description" content="Mundariyt helps teams plan, automate, and ship faster with a single connected workspace. Try the modern platform built for productive teams.">
+  <meta name="keywords" content="Mundariyt, productivity, SaaS, workflow automation, team collaboration">
+  <meta name="author" content="Mundariyt">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mundariyt — Streamline Your Workflow">
+  <meta property="og:description" content="Plan, automate, and ship faster with a single connected workspace built for modern teams.">
+  <meta property="og:site_name" content="Mundariyt">
+  <meta property="og:image" content="https://mundariyt.example.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mundariyt — Streamline Your Workflow">
+  <meta name="twitter:description" content="Plan, automate, and ship faster with a single connected workspace built for modern teams.">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⬢</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ===== Navbar ===== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="brand" aria-label="Mundariyt home">
+        <span class="brand-mark" aria-hidden="true">⬢</span>
+        <span class="brand-text">Mundariyt</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active-link">Home</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-cta">Get Started</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Introducing Mundariyt 2.0</p>
+          <h1>Run your whole team from one connected workspace</h1>
+          <p class="hero-subtext">
+            Mundariyt brings planning, automation, and reporting together so your team spends less
+            time switching tools and more time shipping great work.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Start Free Trial</a>
+            <a href="#features" class="btn btn-secondary">See How It Works</a>
+          </div>
+          <p class="hero-note">No credit card required · Free 14-day trial</p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="node-graph-panel">
+            <div class="node-graph-panel-header">
+              <span class="node-dot node-dot-blue"></span>
+              <span class="node-dot node-dot-orange"></span>
+              <span class="panel-label">Live Workflow</span>
+            </div>
+            <div class="node-graph">
+              <svg class="node-graph-svg" viewBox="0 0 480 400" preserveAspectRatio="xMidYMid meet">
+                <defs>
+                  <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#4f8cff"></stop>
+                    <stop offset="100%" stop-color="#ff8a3d"></stop>
+                  </linearGradient>
+                  <filter id="nodeGlow" x="-60%" y="-60%" width="220%" height="220%">
+                    <feGaussianBlur stdDeviation="5" result="blur"></feGaussianBlur>
+                    <feMerge>
+                      <feMergeNode in="blur"></feMergeNode>
+                      <feMergeNode in="SourceGraphic"></feMergeNode>
+                    </feMerge>
+                  </filter>
+                </defs>
+
+                <path class="flow-line flow-line-1" d="M150,67 C210,67 210,150 245,150"></path>
+                <path class="flow-line flow-line-2" d="M150,267 C210,267 210,177 245,177"></path>
+                <path class="flow-line flow-line-3" d="M315,150 C360,150 360,105 390,105"></path>
+                <path class="flow-line flow-line-4" d="M315,177 C360,177 360,235 390,235"></path>
+                <path class="flow-line flow-line-5" d="M390,235 C412,235 412,300 390,315"></path>
+
+                <g class="graph-node graph-node-rect" filter="url(#nodeGlow)">
+                  <rect x="20" y="40" width="130" height="54" rx="14"></rect>
+                  <text x="85" y="71" text-anchor="middle">Data Input</text>
+                </g>
+                <g class="graph-node graph-node-rect graph-node-core" filter="url(#nodeGlow)">
+                  <rect x="245" y="123" width="140" height="54" rx="14"></rect>
+                  <text x="315" y="154" text-anchor="middle">AI Engine</text>
+                </g>
+                <g class="graph-node graph-node-rect" filter="url(#nodeGlow)">
+                  <rect x="20" y="240" width="130" height="54" rx="14"></rect>
+                  <text x="85" y="271" text-anchor="middle">Automation</text>
+                </g>
+
+                <g class="graph-node graph-node-circle" filter="url(#nodeGlow)">
+                  <circle cx="390" cy="105" r="30"></circle>
+                  <text x="390" y="109" text-anchor="middle">Insights</text>
+                </g>
+                <g class="graph-node graph-node-circle" filter="url(#nodeGlow)">
+                  <circle cx="390" cy="235" r="30"></circle>
+                  <text x="390" y="239" text-anchor="middle">Deploy</text>
+                </g>
+                <g class="graph-node graph-node-circle graph-node-blue" filter="url(#nodeGlow)">
+                  <circle cx="390" cy="315" r="18"></circle>
+                </g>
+              </svg>
+            </div>
+          </div>
+          <div class="floating-card floating-card-1">
+            <strong>+38%</strong>
+            <span>Faster Delivery</span>
+          </div>
+          <div class="floating-card floating-card-2">
+            <strong>99.9%</strong>
+            <span>System Uptime</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Features ===== -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Features</p>
+          <h2>Everything your team needs to move faster</h2>
+          <p class="section-subtext">Purpose-built tools that fit together, so nothing falls through the cracks.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">⚡</div>
+            <h3>Smart Automation</h3>
+            <p>Automate repetitive tasks and approvals so your team can focus on meaningful work.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">📊</div>
+            <h3>Real-Time Analytics</h3>
+            <p>Track progress with live dashboards that turn raw data into clear decisions.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🤝</div>
+            <h3>Seamless Collaboration</h3>
+            <p>Keep everyone aligned with shared boards, comments, and instant updates.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🔒</div>
+            <h3>Enterprise Security</h3>
+            <p>Role-based access, encryption at rest, and audit logs keep your data safe.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🔌</div>
+            <h3>Powerful Integrations</h3>
+            <p>Connect the tools you already use with a growing library of native integrations.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🚀</div>
+            <h3>Built to Scale</h3>
+            <p>From five to five thousand users, Mundariyt grows with your organization.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-visual" aria-hidden="true">
+          <div class="about-card">
+            <div class="about-card-row">
+              <span class="check">✓</span>
+              <span>Unified project workspace</span>
+            </div>
+            <div class="about-card-row">
+              <span class="check">✓</span>
+              <span>Cross-team visibility</span>
+            </div>
+            <div class="about-card-row">
+              <span class="check">✓</span>
+              <span>Automated reporting</span>
+            </div>
+            <div class="about-card-row">
+              <span class="check">✓</span>
+              <span>24/7 dedicated support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <p class="eyebrow">About Mundariyt</p>
+          <h2>Built by operators, for operators</h2>
+          <p>
+            Mundariyt started with a simple frustration: too many tools, not enough clarity.
+            We built a single workspace that combines planning, automation, and reporting so
+            teams of every size can move with confidence and speed.
+          </p>
+          <p>
+            Today, thousands of teams rely on Mundariyt to keep their work organized, their
+            data transparent, and their goals on track.
+          </p>
+          <a href="#contact" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Statistics ===== -->
+    <section class="stats" id="stats" aria-label="Mundariyt statistics">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <span class="stat-number" data-target="12000" data-suffix="+">0</span>
+          <span class="stat-label">Active Teams</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="99" data-suffix=".9%">0</span>
+          <span class="stat-label">Uptime SLA</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="4500000" data-suffix="+">0</span>
+          <span class="stat-label">Tasks Automated</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="24" data-suffix="/7">0</span>
+          <span class="stat-label">Customer Support</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta">
+      <div class="container cta-inner">
+        <h2>Ready to bring your team into one workspace?</h2>
+        <p>Join thousands of teams already working smarter with Mundariyt. Get started in minutes — no setup required.</p>
+        <div class="cta-actions">
+          <a href="#contact" class="btn btn-primary btn-large">Start Free Trial</a>
+          <a href="#contact" class="btn btn-outline btn-large">Talk to Sales</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-intro">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's talk about your team</h2>
+          <p class="section-subtext">
+            Have a question or want a live demo? Fill out the form and we'll get back to you within one business day.
+          </p>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" aria-describedby="nameError" required>
+            <span class="form-error" id="nameError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" aria-describedby="emailError" required>
+            <span class="form-error" id="emailError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" aria-describedby="messageError" required></textarea>
+            <span class="form-error" id="messageError" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark" aria-hidden="true">⬢</span>
+          <span class="brand-text">Mundariyt</span>
+        </a>
+        <p>The connected workspace for planning, automation, and reporting.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Navigate</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Careers</a></li>
+          <li><a href="#contact">Privacy Policy</a></li>
+          <li><a href="#contact">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="#" aria-label="Mundariyt on Twitter">Twitter</a>
+          <a href="#" aria-label="Mundariyt on LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="Mundariyt on GitHub">GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Mundariyt. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
